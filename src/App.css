@@ -1,0 +1,33 @@
+.container{
+width: 50%;
+  height: 400px;
+  border: 1px solid black;
+  margin: 0 auto;
+  margin-top: 50px;
+  background-color: darkgrey;
+}
+.btnContainer{
+  margin-top: 100px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.cnt{
+  text-align: center;
+  margin-top: 30px;
+  font-size: 40px;
+}
+.btnContainer button{
+  border: none;
+ font-size: 18px;
+  padding: 15px;
+  border-radius: 10px;
+}
+h2{
+  text-align: center;
+}
+h3{
+  text-align: center;
+  margin-top: 40px;
+  font-size:xx-large;
+}
